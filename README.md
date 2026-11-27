@@ -16,5 +16,9 @@
 
 <p align="center">
 
+ $${\color{#330f0b}all \space \color{#3d1511}graphics \space \color{#4f2313}are \space \color{#5e3819}by \space \color{#855b28}my \space \color{#ba943a}fiance}$$ 
+
+<p align="center">
+
   ![](https://files.catbox.moe/g5obhv.webp)
 </p>
